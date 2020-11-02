@@ -2,8 +2,8 @@ Welcome to the int213- Word Hunt Game wiki!
 
 # Introduction
 
-__“Word Hunt Game”__ is an interactive game where users have to find the hidden words by selecting the words in the order in the word grid. This game is powered by python. Besides the GUI (Graphical User Interface) is made using a python shared library named Tkinter. For the packaging and dependency management Poetry is used which is available for both Windows and Linux. The configuration (rules) and data for the game are written in YAML (YAML Ain’t Markup Language) data-serialization language, which is similar to JSON excluding the curly braces.
-The game has four (4) levels, which are Mini, Normal, Pro & Pro Max. Each of these levels has different numbers of the word count (the number of hidden words). Mini has eight (8), Normal has thirteen (13), Pro has seventeen (17) and Pro Max has twenty-three (23). Besides, the game has a score counter. When the user gausses a correct word, his/her score increases by one (1).
+__“Word Hunt Game”__ is an interactive game where users have to find the hidden words by selecting the words in the order in the word grid. This game is powered by python. Besides the GUI (Graphical User Interface) is made using a python shared library named __Tkinter__. For the packaging and dependency management Poetry is used which is available for both Windows and Linux. The configuration (rules) and data for the game are written in YAML (YAML Ain’t Markup Language) data-serialization language, which is similar to JSON excluding the curly braces.
+The game has four (4) levels, which are __Mini__, __Normal__, __Pro__ & __Pro Max__. Each of these levels has different numbers of the word count (the number of hidden words). __Mini__ has eight (8), __Normal__ has thirteen (13), __Pro__ has seventeen (17) and __Pro Max__ has twenty-three (23). Besides, the game has a score counter. When the user gausses a correct word, his/her score increases by one (1).
 
 The main features of the game are –
 
@@ -95,6 +95,10 @@ or
 cmd /c "cd int213-word-hunt-game && poetry install && poetry run python main.py"
 ```
   - On Linux
-```powershell
+```bash
 bash run.sh
+```
+or
+```bash
+cd int213-word-hunt-game && poetry install && poetry run python3 main.py
 ```
