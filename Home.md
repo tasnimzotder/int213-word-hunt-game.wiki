@@ -18,6 +18,34 @@ The main features of the game are –
 
 ## Project Folder Structure
 
+```
+int213-word-hunt-game
+│  LICENSE
+│  README.md
+|  run.ps1
+|  run.sh
+|  _config.yaml
+├─ assets
+   |  fizan.png
+   |  game_play.jpg
+   |  game_setup.jpg
+   |  python.png
+   |  souvik.png
+   |  tasnim.png
+   ├─ int213-word-hunt-game
+      | .gitignore
+      |  config.yaml
+      |  gameUtils.py
+      |  main.py
+      |  poetry.lock
+      |  poetry.toml
+      |  pyproject.toml
+      ├─ data
+      |  |  words.yaml
+      ├─ icons
+      | x-48.ico
+```
+
 The folder structure of the project
 
 - The `assets/` directory contains the static assets required for the project.
