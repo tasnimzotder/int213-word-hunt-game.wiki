@@ -1,4 +1,4 @@
-### Submitted by
+### Collaborators
 
 | Roll No. | Regd. No. | Name |
 | -------- | ---------- | -------- |
